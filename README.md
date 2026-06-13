@@ -103,12 +103,6 @@ Automatic-Hand-Sanitizer-Dispenser/
 
 ---
 
-## 📸 Simulation
-
-Add screenshots or a GIF of your Wokwi simulation here.
-
----
-
 ## 📈 Future Improvements
 
 - Add a real sanitizer pump using a relay or motor driver.
